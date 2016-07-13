@@ -1,8 +1,6 @@
-Welcome to the WhatDoWeDo wiki!
+# Welcome to the WhatDoWeDo wiki!
 
-***
-
-# 概要
+## 概要
 
 勉強会を開催しようと思いましたが、何を勉強すれば良いのか分かりません。
 ここで足踏みしていても始まらないので、何をするかを考えるところから、活動を開始します。
