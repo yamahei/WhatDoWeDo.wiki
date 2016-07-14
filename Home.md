@@ -27,11 +27,12 @@
 
 ## やりたいことリスト
 
-* Excel方眼紙の撲滅
-* RedmineをイケてるWBSとして使うためのGUIプラグイン欲しい
-  * イケてるガントチャート [Lychee Redmine](http://lychee-redmine.jp/) （有料）
-* プロジェクト管理のAI化
-  * 進捗管理とかリソース管理とか完全でなくても自動化できないか
+* [Excelに勝てないシステムたち](https://github.com/yamahei/WhatDoWeDo/issues/2)
+  * Excel方眼紙の撲滅
+  * RedmineをイケてるWBSとして使うためのGUIプラグイン欲しい
+    * イケてるガントチャート [Lychee Redmine](http://lychee-redmine.jp/) （有料）
+  * プロジェクト管理のAI化
+    * 進捗管理とかリソース管理とか完全でなくても自動化できないか
 
 
 
