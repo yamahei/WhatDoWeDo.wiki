@@ -28,8 +28,8 @@
 ## やりたいことリスト
 
 * Excel方眼紙の撲滅
-
-
+* RedmineをイケてるWBSとして使うためのGUIプラグイン欲しい
+  * イケてるガントチャート [Lychee Redmine](http://lychee-redmine.jp/) （有料）
 
 
 
