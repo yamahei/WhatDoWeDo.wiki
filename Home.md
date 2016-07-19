@@ -42,6 +42,10 @@
   * プロジェクト管理のAI化
     * 進捗管理とかリソース管理とか完全でなくても自動化できないか
 
+## 公開（着手）中リスト
+
+* ブックマークレット [ [リポジトリ](https://github.com/yamahei/bookmarklets/tree/gh-pages) | [公開ページ](https://yamahei.github.io/bookmarklets/) ]
+
 
 
 
