@@ -45,9 +45,9 @@
 ## 公開（着手）中リスト
 
 * ブックマークレット [ [リポジトリ](https://github.com/yamahei/bookmarklets/tree/gh-pages) | [公開ページ](https://yamahei.github.io/bookmarklets/) ]
-* 複数地点天気予報 [ [リポジトリ](https://github.com/yamahei/WeatherSpots/tree/gh-pages) | [公開ページ](https://yamahei.github.io/WeatherSpots/) ]
-  * Firefoxのセキュリティ制限に引っかかって動かなくなってる。。
-  * 【参考】[混在アクティブコンテンツ “http://…” の読み込みをブロックしました « kawama.jp](http://kawama.jp/archives/2013/08/21/firefox_js_http_block.html)
+* 複数地点天気予報 [ [リポジトリ](https://github.com/yamahei/WeatherSpots/tree/gh-pages) | ~~公開ページ~~ ]
+  * http/s混在のためgh-pagesで動かず。。↓暫定で
+    * http://createjs.sub.jp/test/shw/
 * アイコンフォント検索 [ [リポジトリ](https://github.com/yamahei/IconSearch/tree/gh-pages) | [公開ページ](https://yamahei.github.io/IconSearch/) ]
 
 
