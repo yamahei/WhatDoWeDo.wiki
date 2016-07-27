@@ -41,6 +41,8 @@
     * イケてるガントチャート [Lychee Redmine](http://lychee-redmine.jp/) （有料）
   * プロジェクト管理のAI化
     * 進捗管理とかリソース管理とか完全でなくても自動化できないか
+* instagramのアプリ
+  * instagramAPIを使って、写真がうまくなりたい人が使うアプリ
 
 ## 公開（着手）中リスト
 
