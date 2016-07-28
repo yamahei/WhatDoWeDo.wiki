@@ -51,6 +51,7 @@
   * http/s混在のためgh-pagesで動かず。。↓暫定で
     * http://createjs.sub.jp/test/shw/
 * アイコンフォント検索 [ [リポジトリ](https://github.com/yamahei/IconSearch/tree/gh-pages) | [公開ページ](https://yamahei.github.io/IconSearch/) ]
+* パターン網羅 [ [リポジトリ](https://github.com/yamahei/moura) | [公開ページ](https://yamahei.github.io/moura/) ]
 
 
 
